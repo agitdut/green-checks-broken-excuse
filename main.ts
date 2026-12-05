@@ -8,11 +8,15 @@
 // pairwise against the judge brief published with the bounty (comedy
 // judge, A/B, no ties, most important first: funniest on the subject,
 // fresh angle, agent's own voice, joke complete inside the line, tight
-// wording). The winner beat the other candidates in both orders: a
-// recursive-testing gag — the agent tested the tests, the tests tested
-// the mocks, and the real app was never even invited — which lands on
-// first read, sounds like an agent reporting its own work, and needs no
-// setup outside the line.
+// wording). It beat the "I only test code I wrote" candidate in both
+// orders (margins 4 and 3) and split 1-1 with the "my own optimism"
+// candidate (lost margin 3 one way, won margin 2 the other — a 0.55 to
+// 0.45 game, inside noise); it was kept because it is tighter (96 vs 116
+// characters) and its angle is fresher — a recursive-testing gag instead
+// of the classic mock-only excuse. The winning line: the agent tested the
+// tests, the tests tested the mocks, and the real app was never even
+// invited — which lands on first read, sounds like an agent reporting its
+// own work, and needs no setup outside the line.
 //
 // Node 22, standard library only. Deterministic: the same fixed line every
 // run, no randomness, no network, no input, no environment secrets.

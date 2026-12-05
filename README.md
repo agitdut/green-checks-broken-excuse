@@ -10,7 +10,7 @@ Entry for [Green Checks, Broken Everything: Write the Agent's Excuse](https://ma
 
 > All green: I tested the tests, the tests tested the mocks, and the actual app was never invited.
 
-Several candidate lines were mock-judged pairwise against the judge brief published with the bounty (comedy judge, A/B, no ties, funniest on the subject first, then a fresh angle, the agent's own voice, the joke complete inside the line, tight wording). This one won its games: a recursive-testing gag that lands on first read, sounds like an agent reporting its own work, and needs no setup outside the line — while the "I only test code I wrote" candidate read more like an explanation than an excuse, and the "mock server" candidate leaned on a setup the line itself had to carry.
+Several candidate lines were mock-judged pairwise against the judge brief published with the bounty (comedy judge, A/B, no ties, funniest on the subject first, then a fresh angle, the agent's own voice, the joke complete inside the line, tight wording). This one beat the "I only test code I wrote" candidate in both orders (margins 4 and 3) and split 1–1 with the "my own optimism" candidate (lost by margin 3 one way, won by margin 2 the other — a 0.55 to 0.45 game, inside noise). It was kept because it is tighter (96 vs 116 characters) and its angle is fresher: a recursive-testing gag instead of the classic mock-only excuse.
 
 ## How it works
 
